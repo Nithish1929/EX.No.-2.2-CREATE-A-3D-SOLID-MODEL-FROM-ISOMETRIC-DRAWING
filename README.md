@@ -1,4 +1,4 @@
-<img width="588" height="578" alt="image" src="https://github.com/user-attachments/assets/d8c8cee4-1b62-4aa7-ba0b-8019546ff8a6" /># EX.No.-2.2 CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
+ EX.No.-2.2 CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
 ## Date :15-10-2026
 
 ## AIM:
